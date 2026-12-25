@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body{background:#f7faf8;color:#14261f}
+.field{border:1px solid #9bb0a6;border-radius:6px;padding:8px;background:#fff}
+.btn{background:#0f5c45;color:#fff;border-radius:6px;padding:8px 14px;font-weight:600}
+.card{border:1px solid #c9d8d1;border-radius:10px;padding:10px;background:#fff}
+.h{font-size:1.25rem;font-weight:700;margin-bottom:8px}
